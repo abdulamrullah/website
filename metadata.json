@@ -1,0 +1,6 @@
+{
+  "name": "NetLab TJKT",
+  "description": "Platform pembelajaran jaringan komputer interaktif SMK TKJ Fase F selaras CP resmi, lengkap dengan kalkulator CIDR/VLSM bitwise, simulator RJ-45 & Fiber Optic, visualizer DMZ/Server, topologi SVG dengan terminal CLI aktif, dan asesmen 3 aspek.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
